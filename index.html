@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-i18n="meta.title">Daniel Skorski — Designer & Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Optional: if you provide separate /pl/ pages later, add hreflang links for SEO -->
+  <!-- <link rel="alternate" href="https://www.danielskorski.com/" hreflang="en" />
+       <link rel="alternate" href="https://www.danielskorski.com/pl/" hreflang="pl" /> -->
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/" data-i18n="nav.home">Home</a>
+      <a href="/#about" data-i18n="nav.about">About</a>
+      <a href="/#work" data-i18n="nav.work">Work</a>
+      <a href="/#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <!-- Language switcher -->
+    <div id="langSwitcher">
+      <label for="langSelect" class="visually-hidden" data-i18n="lang.label">Language</label>
+      <select id="langSelect" aria-label="Language selector">
+        <option value="en">English</option>
+        <option value="pl">Polski</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h1 data-i18n="hero.title">Crafting thoughtful digital experiences</h1>
+      <p data-i18n="hero.subtitle">Design, product, and front-end development focused on accessibility.</p>
+    </section>
+
+    <section id="about">
+      <h2 data-i18n="about.title">About</h2>
+      <p data-i18n="about.text">I’m a product designer & front-end developer with a passion for accessible, inclusive web experiences.</p>
+    </section>
+
+    <section id="work">
+      <h2 data-i18n="work.title">Selected Work</h2>
+      <p data-i18n="work.text">A selection of projects I’ve worked on across web and product teams.</p>
+    </section>
+
+    <section id="contact">
+      <h2 data-i18n="contact.title">Get in touch</h2>
+      <p data-i18n="contact.email">Email: hello@example.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footer.copyright">© 2025 Daniel Skorski</p>
+  </footer>
+
+  <script src="/js/i18n.js"></script>
+  <script>
+    // Initialize i18n on page load (uses i18n.js)
+    initI18n({
+      supportedLanguages: ['en','pl'],
+      defaultLanguage: 'en',
+      translationsPath: '/translations' // where translations JSON files are served
+    });
+  </script>
+</body>
+</html>
